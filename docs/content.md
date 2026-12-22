@@ -38,6 +38,7 @@ Write the entry here.
 
 | Entry | File | Date |
 | --- | --- | --- |
+| Fiej | `software/2026-12-22-fiej.md` | 2026-12-22, the day it was added to this site |
 | downagain | `software/2026-10-22-downagain.md` | 2026-10-22, the day it was added to this site |
 | Roam Publish | `software/2026-10-04-roam-publish.md` | 2026-10-04, the day it was added to this site |
 | Beyond Keywords | `research/2025-04-29-beyond-keywords.md` | 2025-04-29, collection last updated |
